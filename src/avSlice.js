@@ -4,13 +4,13 @@ export const avSlice = createSlice({
   name: "av",
   initialState: [
         {
-        img: "https://cdn.mos.cms.futurecdn.net/5VCjBpA4ZyuLLqdWPaUGE5-1200-80.jpg",
+        img: "https://thvnext.bing.com/th/id/OIP.hbpShS1Km_RKIex6pZ4QzAHaE8?w=268&h=180&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3",
         name: "Projectors",
         cost: 200,
         quantity: 0,
     },
     {
-        img: "https://th.bing.com/th/id/OIP.myWHRHeiD9nAl4LjCq-gRgHaFC?w=288&h=196&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3",
+        img: "https://thvnext.bing.com/th/id/OIP.myWHRHeiD9nAl4LjCq-gRgHaFC?w=204&h=180&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3",
         name: "Speaker",
         cost: 35,
         quantity: 0,

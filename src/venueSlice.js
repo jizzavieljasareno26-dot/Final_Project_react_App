@@ -5,19 +5,19 @@ export const venueSlice = createSlice({
   name: "venue",
   initialState: [
     {
-      img: "https://aceevents.eu/wp-content/uploads/2025/02/boardroom-style-setup.jpg",
+      img: "https://cdn.pixabay.com/photo/2023/08/07/09/30/business-8174708_1280.jpg",
       name: "Conference Room (Capacity:15)",
       cost: 3500,
       quantity: 0,
     },
     {
-      img: "https://www.coexcenter.com/wp-content/uploads/2018/11/venue-auditorium-1.jpg",
+      img: "https://i.pinimg.com/originals/a4/71/1c/a4711cd57ebedd9a2cac84fd180f33a3.jpg",
       name: "Auditorium Hall (Capacity:200)",
       cost: 5500,
       quantity: 0,
     },
     {
-      img: "https://tse2.mm.bing.net/th/id/OIP.ei_dMQTS7J5nB4XzPoZXDgHaEK?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3",
+      img: "https://moody.utexas.edu/sites/default/files/2021-09/bmc5102_6125_2015_main.jpeg",
       name: "Presentation Room (Capacity:50)",
       cost: 700,
       quantity: 0,
@@ -29,7 +29,7 @@ export const venueSlice = createSlice({
       quantity: 0,
     },
     {
-      img: "https://tse3.mm.bing.net/th/id/OIP.dKJfgfUac8yVWZOwubnuQQHaFj?cb=12&w=1200&h=900&rs=1&pid=ImgDetMain&o=7&rm=3",
+      img: "https://thvnext.bing.com/th/id/OIP.AACEri4TW8OBMDn6wjdT9AHaFX?w=230&h=180&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3",
       name: "Small Meeting Room (Capacity:5)",
       cost: 1100,
       quantity: 0,
